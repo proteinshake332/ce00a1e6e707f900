@@ -1,0 +1,448 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:09.24,0:00:11.32,Default,,0,0,0,,P.a.: Welcome to the bank\Nof acmetropolis,
+Dialogue: 0,0:00:11.32,0:00:14.44,Default,,0,0,0,,where your deposits\Nare always safe.
+Dialogue: 0,0:00:17.96,0:00:19.80,Default,,0,0,0,,Go ahead, son.\NGive it to him.
+Dialogue: 0,0:00:19.80,0:00:20.92,Default,,0,0,0,,This is my first deposit.
+Dialogue: 0,0:00:20.92,0:00:23.32,Default,,0,0,0,,Well, isn't that exciting?
+Dialogue: 0,0:00:28.84,0:00:30.76,Default,,0,0,0,,Man: Listen up, people!
+Dialogue: 0,0:00:30.76,0:00:33.00,Default,,0,0,0,,[People yelling]
+Dialogue: 0,0:00:35.72,0:00:36.96,Default,,0,0,0,,[Both gasp]
+Dialogue: 0,0:00:36.96,0:00:40.00,Default,,0,0,0,,I am massive.
+Dialogue: 0,0:00:40.00,0:00:41.56,Default,,0,0,0,,This is a robbery,
+Dialogue: 0,0:00:41.56,0:00:44.72,Default,,0,0,0,,so I'd appreciate\Nyour full cooperation.
+Dialogue: 0,0:00:44.72,0:00:45.76,Default,,0,0,0,,Hands up.
+Dialogue: 0,0:00:45.76,0:00:48.72,Default,,0,0,0,,That's not what I call\Ncooperating.
+Dialogue: 0,0:00:52.68,0:00:55.40,Default,,0,0,0,,Now half of you\Nreach for the sky...
+Dialogue: 0,0:00:55.40,0:00:56.72,Default,,0,0,0,,Whaah!\NWhaah!
+Dialogue: 0,0:00:56.72,0:00:58.28,Default,,0,0,0,,Yuhh!\NWhuhh!
+Dialogue: 0,0:00:58.28,0:00:59.24,Default,,0,0,0,,And the other half\Nhit the floor.
+Dialogue: 0,0:00:59.24,0:01:01.12,Default,,0,0,0,,[Groaning]
+Dialogue: 0,0:01:02.56,0:01:03.96,Default,,0,0,0,,Uhh. Huh?
+Dialogue: 0,0:01:03.96,0:01:06.04,Default,,0,0,0,,Mama!
+Dialogue: 0,0:01:06.04,0:01:08.12,Default,,0,0,0,,Ugh.
+Dialogue: 0,0:01:08.12,0:01:10.60,Default,,0,0,0,,As you can tell,\NI'm into gravity.
+Dialogue: 0,0:01:10.60,0:01:14.12,Default,,0,0,0,,Heh heh.\NWell, that and money.
+Dialogue: 0,0:01:17.64,0:01:21.04,Default,,0,0,0,,Ah. 5-foot-thick\Nsteeltanium bolts.
+Dialogue: 0,0:01:21.04,0:01:25.28,Default,,0,0,0,,Heh. Hasn't anyone ever\Nheard of the word "challenge"?
+Dialogue: 0,0:01:31.28,0:01:33.40,Default,,0,0,0,,Hmm. A 100 million\Nin quasarlinium,
+Dialogue: 0,0:01:33.40,0:01:36.16,Default,,0,0,0,,and now it's mine.
+Dialogue: 0,0:01:47.16,0:01:49.12,Default,,0,0,0,,Hey! That's mine!
+Dialogue: 0,0:01:49.12,0:01:51.12,Default,,0,0,0,,Aw, I'm sorry,
+Dialogue: 0,0:01:51.12,0:01:53.12,Default,,0,0,0,,but every little bit helps.
+Dialogue: 0,0:01:58.28,0:02:01.80,Default,,0,0,0,,[Beeping]
+Dialogue: 0,0:02:03.08,0:02:05.72,Default,,0,0,0,,Whaah!\NWhaah!
+Dialogue: 0,0:02:10.08,0:02:11.36,Default,,0,0,0,,Hyah!
+Dialogue: 0,0:02:11.36,0:02:12.96,Default,,0,0,0,,Unh!\NUhh!
+Dialogue: 0,0:02:12.96,0:02:14.80,Default,,0,0,0,,Oh, and have a nice day.
+Dialogue: 0,0:02:14.80,0:02:16.68,Default,,0,0,0,,Ha ha ha!
+Dialogue: 0,0:02:18.00,0:02:20.44,Default,,0,0,0,,In the year 2772,
+Dialogue: 0,0:02:20.44,0:02:23.52,Default,,0,0,0,,a meteor strikes\Nthe city planet of acmetropolis,
+Dialogue: 0,0:02:23.52,0:02:25.40,Default,,0,0,0,,knocking it off its axis.
+Dialogue: 0,0:02:25.40,0:02:28.88,Default,,0,0,0,,This cosmic event releases\Nsupernatural forces,
+Dialogue: 0,0:02:28.88,0:02:30.36,Default,,0,0,0,,unleashing a new kind of hero...
+Dialogue: 0,0:02:30.36,0:02:32.68,Default,,0,0,0,,The loonatics.
+Dialogue: 0,0:02:41.24,0:02:43.48,Default,,0,0,0,,[Choral singing]
+Dialogue: 0,0:03:18.24,0:03:21.64,Default,,0,0,0,,Sportscaster: Hello, and\Nwelcome to the ultimate\Nshowdown,
+Dialogue: 0,0:03:21.64,0:03:24.72,Default,,0,0,0,,the last game\Nof the basherball semifinals.
+Dialogue: 0,0:03:24.72,0:03:28.84,Default,,0,0,0,,The winner today advances\Nto face the acme rangers
+Dialogue: 0,0:03:28.84,0:03:30.44,Default,,0,0,0,,in the mondo bowl.
+Dialogue: 0,0:03:30.44,0:03:32.20,Default,,0,0,0,,Check out this move.
+Dialogue: 0,0:03:32.20,0:03:33.16,Default,,0,0,0,,Hunh!
+Dialogue: 0,0:03:33.16,0:03:35.00,Default,,0,0,0,,Whaah-hah-hah-hah!
+Dialogue: 0,0:03:35.00,0:03:36.64,Default,,0,0,0,,Hunh. Hah.
+Dialogue: 0,0:03:37.28,0:03:38.88,Default,,0,0,0,,Hmm?
+Dialogue: 0,0:03:38.88,0:03:40.84,Default,,0,0,0,,Of course, if I was\Na real basherball player,
+Dialogue: 0,0:03:40.84,0:03:43.92,Default,,0,0,0,,I'd have a professional\Nbasherball gravzooka.
+Dialogue: 0,0:03:43.92,0:03:46.00,Default,,0,0,0,,[Slam muttering]
+Dialogue: 0,0:03:46.00,0:03:47.04,Default,,0,0,0,,Hrr!
+Dialogue: 0,0:03:47.04,0:03:48.16,Default,,0,0,0,,[Laughing]
+Dialogue: 0,0:03:48.16,0:03:49.36,Default,,0,0,0,,I don't know what you said,
+Dialogue: 0,0:03:49.36,0:03:51.16,Default,,0,0,0,,but I'm going to be\Ninsulted anyway.
+Dialogue: 0,0:03:51.16,0:03:53.92,Default,,0,0,0,,Sportscaster: Mr. Leghorn,\Nwho are you rooting for today?
+Dialogue: 0,0:03:53.92,0:03:56.40,Default,,0,0,0,,I would just like to say\Nhow pleased...
+Dialogue: 0,0:03:56.40,0:03:57.48,Default,,0,0,0,,I say... Pleased I am
+Dialogue: 0,0:03:57.48,0:03:59.68,Default,,0,0,0,,to announce the mondo bowl
+Dialogue: 0,0:03:59.68,0:04:02.28,Default,,0,0,0,,is gonna take place\Nat the worldrome.
+Dialogue: 0,0:04:02.28,0:04:04.24,Default,,0,0,0,,What's...
+Dialogue: 0,0:04:05.08,0:04:07.28,Default,,0,0,0,,Team, we have a problem.
+Dialogue: 0,0:04:07.28,0:04:10.08,Default,,0,0,0,,[Groans] Can't it\Nwait till halftime?
+Dialogue: 0,0:04:10.08,0:04:11.76,Default,,0,0,0,,Now, duck.
+Dialogue: 0,0:04:11.76,0:04:13.36,Default,,0,0,0,,What's up, boss?
+Dialogue: 0,0:04:13.36,0:04:14.88,Default,,0,0,0,,There's a thief at large
+Dialogue: 0,0:04:14.88,0:04:17.28,Default,,0,0,0,,committing robberies\Nall over acmetropolis.
+Dialogue: 0,0:04:17.28,0:04:20.00,Default,,0,0,0,,A thief? Isn't that\Nbeneath us supertypes?
+Dialogue: 0,0:04:20.00,0:04:21.84,Default,,0,0,0,,Not if he's a superthief.
+Dialogue: 0,0:04:21.84,0:04:23.56,Default,,0,0,0,,Let's jet!
+Dialogue: 0,0:04:28.76,0:04:29.80,Default,,0,0,0,,[Crowd yelling]
+Dialogue: 0,0:04:29.80,0:04:32.40,Default,,0,0,0,,I am massive.
+Dialogue: 0,0:04:34.44,0:04:35.44,Default,,0,0,0,,You guys chill out,
+Dialogue: 0,0:04:35.44,0:04:37.60,Default,,0,0,0,,and while you're lying around,
+Dialogue: 0,0:04:37.60,0:04:39.00,Default,,0,0,0,,I'll just relieve you\Nof your trinkets. Ha ha ha.
+Dialogue: 0,0:04:39.00,0:04:42.64,Default,,0,0,0,,Ace: Ok, doc,\Nstep away from the egg.
+Dialogue: 0,0:04:43.68,0:04:45.76,Default,,0,0,0,,The loonatics, huh?\NInteresting.
+Dialogue: 0,0:04:45.76,0:04:48.16,Default,,0,0,0,,It appears massive's\Npopularity is growing.
+Dialogue: 0,0:04:48.16,0:04:51.00,Default,,0,0,0,,How about I give\N{\i1}you{\i0}\N{\i1}a choice instead?{\i0}
+Dialogue: 0,0:04:51.00,0:04:52.56,Default,,0,0,0,,Save this one trinket,
+Dialogue: 0,0:04:52.56,0:04:54.12,Default,,0,0,0,,or save yourselves.
+Dialogue: 0,0:04:54.12,0:04:58.04,Default,,0,0,0,,Don't you know the cost\Nof being heroes is rising?
+Dialogue: 0,0:04:59.36,0:05:02.32,Default,,0,0,0,,Now for a hero sandwich.
+Dialogue: 0,0:05:02.32,0:05:03.36,Default,,0,0,0,,No way.
+Dialogue: 0,0:05:03.36,0:05:04.32,Default,,0,0,0,,Tech.
+Dialogue: 0,0:05:04.32,0:05:06.28,Default,,0,0,0,,On it, chief.
+Dialogue: 0,0:05:11.00,0:05:12.28,Default,,0,0,0,,Need some condiments?
+Dialogue: 0,0:05:14.08,0:05:15.56,Default,,0,0,0,,Rrr!
+Dialogue: 0,0:05:15.56,0:05:19.68,Default,,0,0,0,,Try to stop this,\Nrabbit, and this.
+Dialogue: 0,0:05:23.72,0:05:27.84,Default,,0,0,0,,I've finished yo-yoing\Nwith you loonatics.
+Dialogue: 0,0:05:27.84,0:05:29.56,Default,,0,0,0,,Lexi: Ace,\Nthe guards.
+Dialogue: 0,0:05:34.72,0:05:37.36,Default,,0,0,0,,Massive: The museum\Nis now closed.
+Dialogue: 0,0:05:37.36,0:05:39.04,Default,,0,0,0,,Ace: Loonatics,
+Dialogue: 0,0:05:39.04,0:05:41.40,Default,,0,0,0,,we gotta get these\Npeople out of here.
+Dialogue: 0,0:05:43.04,0:05:45.52,Default,,0,0,0,,Huhh!
+Dialogue: 0,0:05:46.80,0:05:48.88,Default,,0,0,0,,Ace: Duck,\Ndon't just stand there
+Dialogue: 0,0:05:48.88,0:05:49.92,Default,,0,0,0,,with your hands\Nin your feathers.
+Dialogue: 0,0:05:49.92,0:05:51.56,Default,,0,0,0,,Grab somethin'!
+Dialogue: 0,0:05:51.56,0:05:53.28,Default,,0,0,0,,Pedestal: Stop,\Nthief. Stop...
+Dialogue: 0,0:05:53.28,0:05:54.72,Default,,0,0,0,,Hey, what's with\Nthe roast duck?
+Dialogue: 0,0:05:54.72,0:05:55.96,Default,,0,0,0,,I'm one of the good guys.
+Dialogue: 0,0:05:55.96,0:05:56.92,Default,,0,0,0,,Ugh!
+Dialogue: 0,0:05:56.92,0:05:58.48,Default,,0,0,0,,Stop, thief.
+Dialogue: 0,0:06:05.40,0:06:07.68,Default,,0,0,0,,Well, guys, looks like\Nmassive skipped.
+Dialogue: 0,0:06:07.68,0:06:10.00,Default,,0,0,0,,How does someone\Nthat big skip?
+Dialogue: 0,0:06:10.00,0:06:11.08,Default,,0,0,0,,Oh, who cares?
+Dialogue: 0,0:06:11.08,0:06:13.36,Default,,0,0,0,,I risked my feathers\Nto save this, uh...
+Dialogue: 0,0:06:13.36,0:06:15.00,Default,,0,0,0,,Really, um...
+Dialogue: 0,0:06:15.00,0:06:16.12,Default,,0,0,0,,What is this?
+Dialogue: 0,0:06:16.12,0:06:17.36,Default,,0,0,0,,We need to pick
+Dialogue: 0,0:06:17.36,0:06:18.84,Default,,0,0,0,,where the next fight goes down,
+Dialogue: 0,0:06:18.84,0:06:20.24,Default,,0,0,0,,get the home-court advantage.
+Dialogue: 0,0:06:20.24,0:06:22.52,Default,,0,0,0,,Zodavia: We could set up\Na sting.
+Dialogue: 0,0:06:23.72,0:06:25.48,Default,,0,0,0,,Duck: A sting.\NThat sounds painful.
+Dialogue: 0,0:06:25.48,0:06:27.16,Default,,0,0,0,,Lay out a trap for him.
+Dialogue: 0,0:06:27.16,0:06:30.28,Default,,0,0,0,,What is the one thing\Nmassive wants the most?
+Dialogue: 0,0:06:30.28,0:06:32.12,Default,,0,0,0,,Money, lots of it.
+Dialogue: 0,0:06:32.12,0:06:36.04,Default,,0,0,0,,That egg was worth\N150 million quasarlinium.
+Dialogue: 0,0:06:36.04,0:06:37.88,Default,,0,0,0,,I'm a little short.
+Dialogue: 0,0:06:37.88,0:06:40.20,Default,,0,0,0,,Got any pennies\Nin your piggy bank, zodavia?
+Dialogue: 0,0:06:40.20,0:06:43.12,Default,,0,0,0,,I have a little set\Naside for a rainy day.
+Dialogue: 0,0:06:43.12,0:06:44.60,Default,,0,0,0,,Do you have an idea?
+Dialogue: 0,0:06:44.60,0:06:50.12,Default,,0,0,0,,Yeah. What if we make\Na very public investment?
+Dialogue: 0,0:06:50.12,0:06:54.72,Default,,0,0,0,,Today is a glorious day\Nfor the luxury rocket industry.
+Dialogue: 0,0:06:54.72,0:06:58.80,Default,,0,0,0,,Please join me in\Nwelcoming our newest investor,
+Dialogue: 0,0:06:58.80,0:07:01.12,Default,,0,0,0,,Mr. Mallard megabucks.
+Dialogue: 0,0:07:01.12,0:07:02.68,Default,,0,0,0,,[Cheering]
+Dialogue: 0,0:07:05.44,0:07:08.12,Default,,0,0,0,,Thank you. Thank you.
+Dialogue: 0,0:07:08.12,0:07:09.56,Default,,0,0,0,,I am happy to invest
+Dialogue: 0,0:07:09.56,0:07:12.92,Default,,0,0,0,,200 million worth of\Nquasarlinium bars
+Dialogue: 0,0:07:12.92,0:07:15.60,Default,,0,0,0,,to build more of these\Ncrazy rocket doohickeys.
+Dialogue: 0,0:07:15.60,0:07:16.76,Default,,0,0,0,,Naturally I'd like\Nthe next model
+Dialogue: 0,0:07:16.76,0:07:18.68,Default,,0,0,0,,to have my face on it, so i'm...
+Dialogue: 0,0:07:18.68,0:07:21.84,Default,,0,0,0,,Duck, don't ad-lib.\NGet on and get off.
+Dialogue: 0,0:07:21.84,0:07:23.20,Default,,0,0,0,,[Whispering]\NRighto.
+Dialogue: 0,0:07:23.20,0:07:24.56,Default,,0,0,0,,So in closing...
+Dialogue: 0,0:07:24.56,0:07:26.32,Default,,0,0,0,,Everyone else in position?
+Dialogue: 0,0:07:26.32,0:07:27.68,Default,,0,0,0,,Oh, yeah.\NHere, ace.
+Dialogue: 0,0:07:27.68,0:07:29.08,Default,,0,0,0,,This is rev in position,\Nand, man, ace,
+Dialogue: 0,0:07:29.08,0:07:30.48,Default,,0,0,0,,i gotta tell you\Nthis is exciting!
+Dialogue: 0,0:07:30.48,0:07:31.68,Default,,0,0,0,,Ace: We got it, rev.
+Dialogue: 0,0:07:31.68,0:07:34.12,Default,,0,0,0,,Is our little surprise\Nready to go?
+Dialogue: 0,0:07:34.12,0:07:35.68,Default,,0,0,0,,My specially made
+Dialogue: 0,0:07:35.68,0:07:38.08,Default,,0,0,0,,handcrafted gravity\Nstabilization gyro
+Dialogue: 0,0:07:38.08,0:07:39.12,Default,,0,0,0,,is all set.
+Dialogue: 0,0:07:39.12,0:07:41.00,Default,,0,0,0,,Any gravity\Naffected by massive
+Dialogue: 0,0:07:41.00,0:07:43.56,Default,,0,0,0,,can be instantly\Nrestored to normal.
+Dialogue: 0,0:07:43.56,0:07:45.20,Default,,0,0,0,,Ace: Then we are good to go.
+Dialogue: 0,0:07:46.56,0:07:47.68,Default,,0,0,0,,Hey!
+Dialogue: 0,0:07:47.68,0:07:49.40,Default,,0,0,0,,2 sparkling waters.
+Dialogue: 0,0:07:49.40,0:07:51.72,Default,,0,0,0,,Oh, I, uh...\NI'm closed.
+Dialogue: 0,0:07:51.72,0:07:53.68,Default,,0,0,0,,But, uh, you just got here.
+Dialogue: 0,0:07:53.68,0:07:55.64,Default,,0,0,0,,Well, I...\NThat is to sa...
+Dialogue: 0,0:07:55.64,0:07:57.52,Default,,0,0,0,,Here. Have a straw\Non the house.
+Dialogue: 0,0:07:57.52,0:08:00.40,Default,,0,0,0,,Well, well, well.\NWhat have we here?
+Dialogue: 0,0:08:00.40,0:08:02.48,Default,,0,0,0,,Massive amounts of quasarlinium
+Dialogue: 0,0:08:02.48,0:08:04.28,Default,,0,0,0,,and massive amounts of me.
+Dialogue: 0,0:08:04.28,0:08:06.28,Default,,0,0,0,,[Crowd panicking]
+Dialogue: 0,0:08:06.28,0:08:07.72,Default,,0,0,0,,That's right. Run.
+Dialogue: 0,0:08:07.72,0:08:10.72,Default,,0,0,0,,Run before you make me\Nthrow my weight around.
+Dialogue: 0,0:08:10.72,0:08:13.84,Default,,0,0,0,,No one stands up to massive.
+Dialogue: 0,0:08:13.84,0:08:15.36,Default,,0,0,0,,Ace: Yo, mean and green!
+Dialogue: 0,0:08:15.36,0:08:16.96,Default,,0,0,0,,Didn't your mother ever tell you
+Dialogue: 0,0:08:16.96,0:08:18.52,Default,,0,0,0,,that money can't\Nbuy you happiness?
+Dialogue: 0,0:08:18.52,0:08:21.04,Default,,0,0,0,,She did. That's why\NI'm stealing it.
+Dialogue: 0,0:08:21.04,0:08:22.00,Default,,0,0,0,,Ha ha ha ha ha ha!
+Dialogue: 0,0:08:22.00,0:08:26.68,Default,,0,0,0,,My body's so dense,\NI'm invincible.
+Dialogue: 0,0:08:29.16,0:08:30.48,Default,,0,0,0,,Ace: Yah! Uhh!
+Dialogue: 0,0:08:30.48,0:08:32.32,Default,,0,0,0,,You really think\Nyour puny attacks
+Dialogue: 0,0:08:32.32,0:08:33.68,Default,,0,0,0,,are gonna do any good?
+Dialogue: 0,0:08:33.68,0:08:36.68,Default,,0,0,0,,You have\N{\i1}no{\i0}\Nchance\Nagainst my powers.
+Dialogue: 0,0:08:38.40,0:08:40.60,Default,,0,0,0,,Quick, everyone,\Nwhile he's down!
+Dialogue: 0,0:08:43.92,0:08:45.24,Default,,0,0,0,,Hrrr!
+Dialogue: 0,0:08:45.24,0:08:47.04,Default,,0,0,0,,Whaah!\NWhoa!
+Dialogue: 0,0:08:48.88,0:08:51.48,Default,,0,0,0,,Feeling a little lightheaded?
+Dialogue: 0,0:08:51.48,0:08:52.44,Default,,0,0,0,,Huuh!
+Dialogue: 0,0:08:52.44,0:08:55.32,Default,,0,0,0,,Ahem.\NForget about somebody?
+Dialogue: 0,0:08:55.32,0:08:57.20,Default,,0,0,0,,Not exactly.
+Dialogue: 0,0:08:58.00,0:08:58.88,Default,,0,0,0,,Yarrgh!
+Dialogue: 0,0:08:58.88,0:09:01.32,Default,,0,0,0,,You see, all their weight
+Dialogue: 0,0:09:01.32,0:09:03.04,Default,,0,0,0,,has to go\N{\i1}somewhere.{\i0}
+Dialogue: 0,0:09:03.04,0:09:05.36,Default,,0,0,0,,[Strained]\NThanks for clarifying.
+Dialogue: 0,0:09:05.36,0:09:07.52,Default,,0,0,0,,I think you all need a vacation.
+Dialogue: 0,0:09:07.52,0:09:08.80,Default,,0,0,0,,Oh, where to send you.
+Dialogue: 0,0:09:08.80,0:09:11.24,Default,,0,0,0,,Oh, I don't know.\NHow about the moon?
+Dialogue: 0,0:09:11.24,0:09:12.56,Default,,0,0,0,,Yes. Ha ha ha.
+Dialogue: 0,0:09:12.56,0:09:15.36,Default,,0,0,0,,Farewell, loonatics.
+Dialogue: 0,0:09:15.36,0:09:18.12,Default,,0,0,0,,[All yelling]
+Dialogue: 0,0:09:26.16,0:09:27.60,Default,,0,0,0,,According to this,
+Dialogue: 0,0:09:27.60,0:09:30.72,Default,,0,0,0,,I weigh negative 1,268 pounds.
+Dialogue: 0,0:09:30.72,0:09:31.76,Default,,0,0,0,,Fascinating.
+Dialogue: 0,0:09:31.76,0:09:33.32,Default,,0,0,0,,Real interesting, tech,
+Dialogue: 0,0:09:33.32,0:09:34.64,Default,,0,0,0,,but can you make us heavier?
+Dialogue: 0,0:09:34.64,0:09:36.96,Default,,0,0,0,,That is, without\Nmaking us look bloated.
+Dialogue: 0,0:09:36.96,0:09:38.56,Default,,0,0,0,,And do it before we run out
+Dialogue: 0,0:09:38.56,0:09:39.84,Default,,0,0,0,,of air to breathe.
+Dialogue: 0,0:09:39.84,0:09:42.08,Default,,0,0,0,,Duck, can you point\Ntech's gyro up at us?
+Dialogue: 0,0:09:42.08,0:09:44.24,Default,,0,0,0,,[Straining]
+Dialogue: 0,0:09:44.24,0:09:47.32,Default,,0,0,0,,No, unless I can\Ndo it by lying here
+Dialogue: 0,0:09:47.32,0:09:49.20,Default,,0,0,0,,and not moving.
+Dialogue: 0,0:09:50.84,0:09:53.84,Default,,0,0,0,,Nnnrr! Hang on.\NI have an idea.
+Dialogue: 0,0:09:55.64,0:09:58.36,Default,,0,0,0,,Oh, yeah.\NThe duck has landed.
+Dialogue: 0,0:09:58.36,0:10:00.08,Default,,0,0,0,,Whoa! Still heavy! Ugh!
+Dialogue: 0,0:10:01.04,0:10:02.36,Default,,0,0,0,,Yeep!
+Dialogue: 0,0:10:05.60,0:10:08.04,Default,,0,0,0,,Hold on.\NI'm comin' for ya.
+Dialogue: 0,0:10:08.04,0:10:11.04,Default,,0,0,0,,If I can steer this thing.
+Dialogue: 0,0:10:11.04,0:10:12.76,Default,,0,0,0,,Thanks, duck.\NWe see you.
+Dialogue: 0,0:10:12.76,0:10:14.28,Default,,0,0,0,,Everybody hang on.
+Dialogue: 0,0:10:18.64,0:10:20.36,Default,,0,0,0,,Slam, let's hitch a ride.
+Dialogue: 0,0:10:20.36,0:10:21.36,Default,,0,0,0,,Hrrr!
+Dialogue: 0,0:10:23.28,0:10:25.16,Default,,0,0,0,,Got one shot at this.
+Dialogue: 0,0:10:31.80,0:10:34.08,Default,,0,0,0,,Yeh! Yaah!
+Dialogue: 0,0:10:35.80,0:10:38.20,Default,,0,0,0,,[Grunting]
+Dialogue: 0,0:10:40.28,0:10:41.40,Default,,0,0,0,,[Beeping]
+Dialogue: 0,0:10:48.64,0:10:50.84,Default,,0,0,0,,Duck's weight has crushed\Nthe controls beyond repair.
+Dialogue: 0,0:10:50.84,0:10:53.04,Default,,0,0,0,,It's gonna be a\Nrough landing.
+Dialogue: 0,0:11:00.12,0:11:01.76,Default,,0,0,0,,Tech: Now to grab\Nthe gyro
+Dialogue: 0,0:11:01.76,0:11:03.76,Default,,0,0,0,,and restore us\Nto normal gravity.
+Dialogue: 0,0:11:09.84,0:11:12.88,Default,,0,0,0,,That's it.\NCome to papa.
+Dialogue: 0,0:11:13.84,0:11:16.24,Default,,0,0,0,,Ugh.\NUhh!
+Dialogue: 0,0:11:16.24,0:11:17.72,Default,,0,0,0,,[Slam growling]
+Dialogue: 0,0:11:17.72,0:11:19.48,Default,,0,0,0,,[Chuckles]
+Dialogue: 0,0:11:19.48,0:11:20.84,Default,,0,0,0,,The gyro works.
+Dialogue: 0,0:11:20.84,0:11:23.16,Default,,0,0,0,,We have gravity.
+Dialogue: 0,0:11:23.16,0:11:25.92,Default,,0,0,0,,That's massive 2\Nand good guys zero.
+Dialogue: 0,0:11:25.92,0:11:27.00,Default,,0,0,0,,So we know his power
+Dialogue: 0,0:11:27.00,0:11:28.20,Default,,0,0,0,,is all about give and take...
+Dialogue: 0,0:11:28.20,0:11:29.92,Default,,0,0,0,,Making something\Nlighter or heavier,
+Dialogue: 0,0:11:29.92,0:11:30.92,Default,,0,0,0,,then vice versa.
+Dialogue: 0,0:11:30.92,0:11:32.36,Default,,0,0,0,,Maybe we can figure out
+Dialogue: 0,0:11:32.36,0:11:34.20,Default,,0,0,0,,how to use that\N{\i1}against{\i0}\Nhim.
+Dialogue: 0,0:11:34.20,0:11:36.04,Default,,0,0,0,,Got that right.
+Dialogue: 0,0:11:36.04,0:11:37.72,Default,,0,0,0,,It's about time for us to\Nthrow\N{\i1}our{\i0}\Nweight around.
+Dialogue: 0,0:11:37.72,0:11:38.96,Default,,0,0,0,,He stole 100 million\Nfrom the bank,
+Dialogue: 0,0:11:38.96,0:11:40.52,Default,,0,0,0,,the egg was worth 150,
+Dialogue: 0,0:11:40.52,0:11:41.52,Default,,0,0,0,,and we set him up
+Dialogue: 0,0:11:41.52,0:11:43.84,Default,,0,0,0,,with 200 million quasarlinium.
+Dialogue: 0,0:11:43.84,0:11:45.20,Default,,0,0,0,,Oh, he keeps\None-upping himself,
+Dialogue: 0,0:11:45.20,0:11:47.24,Default,,0,0,0,,so what's worth\Nmore than that?
+Dialogue: 0,0:11:47.24,0:11:49.84,Default,,0,0,0,,All this chasing\Nis gonna make us miss
+Dialogue: 0,0:11:49.84,0:11:51.64,Default,,0,0,0,,the basherball game\Nat the worldrome,
+Dialogue: 0,0:11:51.64,0:11:53.04,Default,,0,0,0,,and I wanna see who's gonna win
+Dialogue: 0,0:11:53.04,0:11:54.48,Default,,0,0,0,,this year's trophy.
+Dialogue: 0,0:11:54.48,0:11:56.20,Default,,0,0,0,,That trophy's been\Nall over the news,
+Dialogue: 0,0:11:56.20,0:11:58.88,Default,,0,0,0,,and I bet it's pretty expensive.
+Dialogue: 0,0:11:58.88,0:12:01.28,Default,,0,0,0,,Sportscaster: Yes,\Nthe biggest, most expensive
+Dialogue: 0,0:12:01.28,0:12:03.56,Default,,0,0,0,,trophy in the world\Nis up for grabs today,
+Dialogue: 0,0:12:03.56,0:12:06.20,Default,,0,0,0,,because this is the mondo bowl,
+Dialogue: 0,0:12:06.20,0:12:08.48,Default,,0,0,0,,and we're live at the worldrome.
+Dialogue: 0,0:12:08.48,0:12:10.88,Default,,0,0,0,,Tonight's game is sure\Nto be a spectacle.
+Dialogue: 0,0:12:10.88,0:12:15.08,Default,,0,0,0,,It's the acmetropolis\Nrangers versus the larachian\Nmanglers.
+Dialogue: 0,0:12:15.08,0:12:18.80,Default,,0,0,0,,And with me now is ranger\Nstarting backer trick daley.
+Dialogue: 0,0:12:18.80,0:12:20.12,Default,,0,0,0,,How do you feel\Ntonight, trick?
+Dialogue: 0,0:12:20.12,0:12:21.68,Default,,0,0,0,,I feel pumped and\Nready to play,
+Dialogue: 0,0:12:21.68,0:12:23.00,Default,,0,0,0,,Mr. Sportscaster man.\NHa ha!
+Dialogue: 0,0:12:23.00,0:12:24.44,Default,,0,0,0,,Good luck, trick.\NAnd remember,
+Dialogue: 0,0:12:24.44,0:12:27.60,Default,,0,0,0,,this is what you're\Nplaying for...
+Dialogue: 0,0:12:27.60,0:12:30.04,Default,,0,0,0,,The solid-gold, diamond-studded
+Dialogue: 0,0:12:30.04,0:12:31.64,Default,,0,0,0,,mondo trophy of the worldrome
+Dialogue: 0,0:12:31.64,0:12:34.88,Default,,0,0,0,,worth over 250,000 quasarlinium.
+Dialogue: 0,0:12:34.88,0:12:36.28,Default,,0,0,0,,Think you can win tonight?
+Dialogue: 0,0:12:36.28,0:12:38.16,Default,,0,0,0,,Aw, man, we the best team\Nin the league.
+Dialogue: 0,0:12:38.16,0:12:40.20,Default,,0,0,0,,We're gonna mangle\Nthe manglers, man.
+Dialogue: 0,0:12:40.20,0:12:43.32,Default,,0,0,0,,Oh, I'm sorry, trick,\Nbut tonight's victory
+Dialogue: 0,0:12:43.32,0:12:44.92,Default,,0,0,0,,is\N{\i1}not{\i0}\Ngonna be\Na team effort.
+Dialogue: 0,0:12:44.92,0:12:47.04,Default,,0,0,0,,I'm here now\Nwith worldrome owner
+Dialogue: 0,0:12:47.04,0:12:50.16,Default,,0,0,0,,and basherball league\Npresident, Mr. Leghorn.
+Dialogue: 0,0:12:50.16,0:12:51.80,Default,,0,0,0,,What do you have there, sir?
+Dialogue: 0,0:12:51.80,0:12:54.32,Default,,0,0,0,,When I watch a basherball game,
+Dialogue: 0,0:12:54.32,0:12:56.92,Default,,0,0,0,,I always... I say...\NAlways keep a pot
+Dialogue: 0,0:12:56.92,0:12:59.28,Default,,0,0,0,,of my own special-recipe\Nchili-gurt close by.
+Dialogue: 0,0:12:59.28,0:13:03.28,Default,,0,0,0,,It's the official snack\Nof the worldrome!
+Dialogue: 0,0:13:03.28,0:13:05.36,Default,,0,0,0,,[Crowd cheering]
+Dialogue: 0,0:13:06.68,0:13:08.04,Default,,0,0,0,,You ready, tech?
+Dialogue: 0,0:13:08.04,0:13:10.12,Default,,0,0,0,,Yes. These gauntlets\Nuse the same
+Dialogue: 0,0:13:10.12,0:13:12.44,Default,,0,0,0,,gravity stabilization\Ntechnology as my gyro
+Dialogue: 0,0:13:12.44,0:13:14.80,Default,,0,0,0,,and should neutralize\Nmassive's powers.
+Dialogue: 0,0:13:14.80,0:13:16.28,Default,,0,0,0,,All we have to do\Nis get them on him.
+Dialogue: 0,0:13:16.28,0:13:18.12,Default,,0,0,0,,Sportscaster:\NThe acmetropolis rangers
+Dialogue: 0,0:13:18.12,0:13:20.48,Default,,0,0,0,,are on their bikes\Nand entering the arena.
+Dialogue: 0,0:13:20.48,0:13:24.20,Default,,0,0,0,,And now here come\Nthe larachian manglers.
+Dialogue: 0,0:13:24.20,0:13:26.44,Default,,0,0,0,,The game today will settle\Na long-running feud
+Dialogue: 0,0:13:26.44,0:13:28.44,Default,,0,0,0,,between these 2 teams.
+Dialogue: 0,0:13:28.44,0:13:31.04,Default,,0,0,0,,The rangers and the manglers\Nhave taken the field,
+Dialogue: 0,0:13:31.04,0:13:33.88,Default,,0,0,0,,and Mr. Leghorn\Nis about to gravzooka
+Dialogue: 0,0:13:33.88,0:13:35.12,Default,,0,0,0,,the first ball into play.
+Dialogue: 0,0:13:35.12,0:13:38.00,Default,,0,0,0,,Heh heh heh heh heh heh.
+Dialogue: 0,0:13:40.84,0:13:42.80,Default,,0,0,0,,And they're off.
+Dialogue: 0,0:13:42.80,0:13:44.56,Default,,0,0,0,,These are 2 fierce rivals,
+Dialogue: 0,0:13:44.56,0:13:48.04,Default,,0,0,0,,and we can clearly see why\Nthey call it basherball.
+Dialogue: 0,0:13:48.04,0:13:51.60,Default,,0,0,0,,Wow! And trick daley\Ngravzookas the first ball.
+Dialogue: 0,0:13:51.60,0:13:55.28,Default,,0,0,0,,And he passes to number 2,\NChris kaye, the mauler.
+Dialogue: 0,0:13:55.28,0:13:58.00,Default,,0,0,0,,The manglers are in hot pursuit.
+Dialogue: 0,0:13:58.00,0:13:58.92,Default,,0,0,0,,He looks unstoppable.
+Dialogue: 0,0:13:58.92,0:13:59.92,Default,,0,0,0,,He shoots.
+Dialogue: 0,0:13:59.92,0:14:00.96,Default,,0,0,0,,He scores!
+Dialogue: 0,0:14:00.96,0:14:02.28,Default,,0,0,0,,[Horn blows]
+Dialogue: 0,0:14:02.28,0:14:05.24,Default,,0,0,0,,The manglers now have the ball.
+Dialogue: 0,0:14:05.24,0:14:08.68,Default,,0,0,0,,Magma Cassius looks\Nto even up the score.
+Dialogue: 0,0:14:08.68,0:14:10.00,Default,,0,0,0,,Cassius shoots.
+Dialogue: 0,0:14:10.00,0:14:12.08,Default,,0,0,0,,And Chris the mauler intercepts
+Dialogue: 0,0:14:12.08,0:14:13.88,Default,,0,0,0,,and passes on to number 4.
+Dialogue: 0,0:14:13.88,0:14:15.72,Default,,0,0,0,,This looks like\Nthe old hook-and-ladder,
+Dialogue: 0,0:14:15.72,0:14:16.68,Default,,0,0,0,,as trick daley shoots and...
+Dialogue: 0,0:14:16.68,0:14:18.00,Default,,0,0,0,,[Crowd gasps]
+Dialogue: 0,0:14:18.00,0:14:19.48,Default,,0,0,0,,I can't believe it.\NIt stopped in mid-air.
+Dialogue: 0,0:14:19.48,0:14:23.56,Default,,0,0,0,,This is the most\Nincredible thing I've ever seen!
+Dialogue: 0,0:14:23.56,0:14:25.08,Default,,0,0,0,,He's here.
+Dialogue: 0,0:14:25.08,0:14:27.08,Default,,0,0,0,,Folks, you're witnessing\Nsports history today.
+Dialogue: 0,0:14:27.08,0:14:29.24,Default,,0,0,0,,And what's this?
+Dialogue: 0,0:14:29.24,0:14:30.96,Default,,0,0,0,,A new player on the field?
+Dialogue: 0,0:14:30.96,0:14:32.56,Default,,0,0,0,,Let's move.
+Dialogue: 0,0:14:32.56,0:14:33.60,Default,,0,0,0,,[Crowd booing]
+Dialogue: 0,0:14:33.60,0:14:34.68,Default,,0,0,0,,Sorry for\Nthe massive interruption.
+Dialogue: 0,0:14:34.68,0:14:37.20,Default,,0,0,0,,I'm sure you all recognize me,
+Dialogue: 0,0:14:37.20,0:14:40.52,Default,,0,0,0,,so, yes, it is safe to\Nassume this is a robbery.
+Dialogue: 0,0:14:40.52,0:14:43.44,Default,,0,0,0,,Now half of you\Nreach for the sky...
+Dialogue: 0,0:14:43.44,0:14:44.96,Default,,0,0,0,,Whuh?\NWhaah!
+Dialogue: 0,0:14:44.96,0:14:46.64,Default,,0,0,0,,And the other half\Nhit the floor.
+Dialogue: 0,0:14:46.64,0:14:47.88,Default,,0,0,0,,[Groaning]
+Dialogue: 0,0:14:47.88,0:14:51.32,Default,,0,0,0,,Ok, sir, you made...\NI say... You've made your point.
+Dialogue: 0,0:14:51.32,0:14:53.20,Default,,0,0,0,,Here. Take this and scram.
+Dialogue: 0,0:14:53.20,0:14:55.12,Default,,0,0,0,,I'm not some petty thief,
+Dialogue: 0,0:14:55.12,0:14:56.52,Default,,0,0,0,,Mr. Leghorn.
+Dialogue: 0,0:14:56.52,0:14:58.40,Default,,0,0,0,,Who else in acmetropolis\Nwould ever have the guts
+Dialogue: 0,0:14:58.40,0:15:00.80,Default,,0,0,0,,to steal something on live TV?
+Dialogue: 0,0:15:00.80,0:15:02.20,Default,,0,0,0,,I'm the greatest thief
+Dialogue: 0,0:15:02.20,0:15:03.84,Default,,0,0,0,,acmetropolis has ever seen,
+Dialogue: 0,0:15:03.84,0:15:06.00,Default,,0,0,0,,so I'm gonna have to go home
+Dialogue: 0,0:15:06.00,0:15:08.24,Default,,0,0,0,,with something a lot bigger.
+Dialogue: 0,0:15:14.04,0:15:15.28,Default,,0,0,0,,Thanks\Nto you, Mr. Leghorn,
+Dialogue: 0,0:15:15.28,0:15:16.56,Default,,0,0,0,,this is the crime\Nof the millennium.
+Dialogue: 0,0:15:16.56,0:15:18.20,Default,,0,0,0,,Your ratings should\Ngo through the roof.
+Dialogue: 0,0:15:18.20,0:15:19.40,Default,,0,0,0,,Ace: You know,\Nfor the price of the ticket,
+Dialogue: 0,0:15:19.40,0:15:22.36,Default,,0,0,0,,you'd think we'd get\Na better halftime show.
+Dialogue: 0,0:15:23.72,0:15:25.88,Default,,0,0,0,,Ace: Take him down, slam!
+Dialogue: 0,0:15:25.88,0:15:27.84,Default,,0,0,0,,Ha ha ha ha ha!
+Dialogue: 0,0:15:27.84,0:15:29.08,Default,,0,0,0,,Aah!\NHuh?
+Dialogue: 0,0:15:29.08,0:15:30.12,Default,,0,0,0,,[Crowd cheers]
+Dialogue: 0,0:15:30.12,0:15:32.16,Default,,0,0,0,,Aah!\NRev, go!
+Dialogue: 0,0:15:32.16,0:15:33.08,Default,,0,0,0,,Ok, so now I can\Ngive this guy a taste
+Dialogue: 0,0:15:33.08,0:15:34.00,Default,,0,0,0,,of his own medicine.
+Dialogue: 0,0:15:34.00,0:15:35.52,Default,,0,0,0,,Let's see how you like it
+Dialogue: 0,0:15:35.52,0:15:36.60,Default,,0,0,0,,when you're being\Npunched around, big guy.
+Dialogue: 0,0:15:36.60,0:15:37.96,Default,,0,0,0,,Ugh!\NUhh!
+Dialogue: 0,0:15:37.96,0:15:39.92,Default,,0,0,0,,Time for you to slow down, bird.
+Dialogue: 0,0:15:39.92,0:15:42.52,Default,,0,0,0,,Unh! Too heavy!
+Dialogue: 0,0:15:42.52,0:15:45.12,Default,,0,0,0,,Yah! Nnnnnnnn!
+Dialogue: 0,0:15:45.12,0:15:47.24,Default,,0,0,0,,[Growling]
+Dialogue: 0,0:15:49.12,0:15:51.24,Default,,0,0,0,,Not this time, big guy!
+Dialogue: 0,0:15:51.96,0:15:53.08,Default,,0,0,0,,Uh-oh.
+Dialogue: 0,0:15:53.08,0:15:54.88,Default,,0,0,0,,Got ya, slam.
+Dialogue: 0,0:15:54.88,0:15:56.40,Default,,0,0,0,,I'll reverse this with my...
+Dialogue: 0,0:15:56.40,0:15:58.60,Default,,0,0,0,,Uhh! Going down.
+Dialogue: 0,0:15:58.60,0:15:59.96,Default,,0,0,0,,Yehh!
+Dialogue: 0,0:16:02.24,0:16:03.76,Default,,0,0,0,,Tech, are you ok?
+Dialogue: 0,0:16:03.76,0:16:05.20,Default,,0,0,0,,Define ok.
+Dialogue: 0,0:16:05.20,0:16:07.60,Default,,0,0,0,,Hey, uh, I'm just\Ngonna borrow these.
+Dialogue: 0,0:16:07.60,0:16:08.68,Default,,0,0,0,,Fire!
+Dialogue: 0,0:16:11.80,0:16:13.16,Default,,0,0,0,,Uhh!
+Dialogue: 0,0:16:13.16,0:16:15.04,Default,,0,0,0,,Lexi: Tag! You're it!
+Dialogue: 0,0:16:16.24,0:16:18.48,Default,,0,0,0,,Score one for the home team.
+Dialogue: 0,0:16:19.24,0:16:20.60,Default,,0,0,0,,[Speaking larachian]
+Dialogue: 0,0:16:20.60,0:16:22.28,Default,,0,0,0,,Oops. And you guys.
+Dialogue: 0,0:16:22.28,0:16:24.60,Default,,0,0,0,,Why, you little...
+Dialogue: 0,0:16:26.28,0:16:27.96,Default,,0,0,0,,[Gasps]
+Dialogue: 0,0:16:27.96,0:16:29.20,Default,,0,0,0,,Hah!
+Dialogue: 0,0:16:29.20,0:16:30.92,Default,,0,0,0,,Ace: Game's over, massive.
+Dialogue: 0,0:16:30.92,0:16:31.88,Default,,0,0,0,,Ha ha ha ha!
+Dialogue: 0,0:16:31.88,0:16:34.08,Default,,0,0,0,,I told you, you can't hurt me.
+Dialogue: 0,0:16:34.08,0:16:35.64,Default,,0,0,0,,Maybe not,
+Dialogue: 0,0:16:35.64,0:16:37.68,Default,,0,0,0,,but I'm working on making\Nyou pretty uncomfortable.
+Dialogue: 0,0:16:37.68,0:16:39.88,Default,,0,0,0,,Duck, Lexi, blast him!
+Dialogue: 0,0:16:39.88,0:16:42.12,Default,,0,0,0,,[Gasps] Aah!
+Dialogue: 0,0:16:44.20,0:16:46.12,Default,,0,0,0,,My trophy!
+Dialogue: 0,0:16:52.84,0:16:54.64,Default,,0,0,0,,Ugh!
+Dialogue: 0,0:16:56.84,0:16:59.80,Default,,0,0,0,,Ok, I've really had
+Dialogue: 0,0:16:59.80,0:17:01.20,Default,,0,0,0,,about enough of...
+Dialogue: 0,0:17:01.20,0:17:03.40,Default,,0,0,0,,What's the matter?\NDon't like chili-gurt...
+Dialogue: 0,0:17:03.40,0:17:05.40,Default,,0,0,0,,Beans and all\Nthat delicious...
+Dialogue: 0,0:17:05.40,0:17:06.44,Default,,0,0,0,,Gurt.
+Dialogue: 0,0:17:06.44,0:17:07.84,Default,,0,0,0,,Of course, it make you\Npack on the pounds.
+Dialogue: 0,0:17:07.84,0:17:09.20,Default,,0,0,0,,That's why\Nyou'll never see me...
+Dialogue: 0,0:17:09.20,0:17:10.76,Default,,0,0,0,,Oh, you wanna be lighter?
+Dialogue: 0,0:17:10.76,0:17:11.68,Default,,0,0,0,,Fine.
+Dialogue: 0,0:17:11.68,0:17:14.68,Default,,0,0,0,,Uh, that's not\Nexactly what... Aiiii!
+Dialogue: 0,0:17:14.68,0:17:16.60,Default,,0,0,0,,Going up.
+Dialogue: 0,0:17:17.80,0:17:18.80,Default,,0,0,0,,You get him, duck?
+Dialogue: 0,0:17:18.80,0:17:21.00,Default,,0,0,0,,That would be a no.
+Dialogue: 0,0:17:21.00,0:17:22.20,Default,,0,0,0,,Yah!
+Dialogue: 0,0:17:22.20,0:17:25.28,Default,,0,0,0,,Come on down and\Njoin the party.
+Dialogue: 0,0:17:25.28,0:17:26.84,Default,,0,0,0,,Lexi: Eww! Duck cooties!
+Dialogue: 0,0:17:26.84,0:17:28.28,Default,,0,0,0,,Wait. Don't move.
+Dialogue: 0,0:17:28.28,0:17:29.96,Default,,0,0,0,,I think we're holding\Neach other in place.
+Dialogue: 0,0:17:29.96,0:17:32.28,Default,,0,0,0,,Eww! My face is\Nin your armpit!
+Dialogue: 0,0:17:32.28,0:17:34.16,Default,,0,0,0,,Now, where was I?
+Dialogue: 0,0:17:34.16,0:17:36.12,Default,,0,0,0,,Eh...
+Dialogue: 0,0:17:36.12,0:17:38.20,Default,,0,0,0,,The trophy!
+Dialogue: 0,0:17:39.40,0:17:41.80,Default,,0,0,0,,When are they gonna learn?
+Dialogue: 0,0:17:41.80,0:17:44.72,Default,,0,0,0,,Massive always gets paid.
+Dialogue: 0,0:17:44.72,0:17:46.36,Default,,0,0,0,,Now, now. Gently.
+Dialogue: 0,0:17:46.36,0:17:49.32,Default,,0,0,0,,You know you didn't\Nwin that. Hunh!
+Dialogue: 0,0:17:50.24,0:17:51.92,Default,,0,0,0,,You're through,
+Dialogue: 0,0:17:51.92,0:17:53.68,Default,,0,0,0,,you flea-bitten\Nrabbit! Ha ha!
+Dialogue: 0,0:17:53.68,0:17:55.60,Default,,0,0,0,,That's bunny, doc.
+Dialogue: 0,0:17:56.64,0:17:58.64,Default,,0,0,0,,Ha! Oh, you missed.
+Dialogue: 0,0:17:58.64,0:18:00.84,Default,,0,0,0,,Well, then,\Nbunny's going down.
+Dialogue: 0,0:18:03.12,0:18:05.88,Default,,0,0,0,,No, you are, doc.
+Dialogue: 0,0:18:05.88,0:18:07.16,Default,,0,0,0,,Huh?
+Dialogue: 0,0:18:10.00,0:18:12.24,Default,,0,0,0,,[Groaning]
+Dialogue: 0,0:18:14.04,0:18:18.28,Default,,0,0,0,,Here's a little bling-bling\Nfor your trip to sing sing.
+Dialogue: 0,0:18:20.16,0:18:21.80,Default,,0,0,0,,If you think these things
+Dialogue: 0,0:18:21.80,0:18:25.08,Default,,0,0,0,,can hold me, you're wrong.
+Dialogue: 0,0:18:25.08,0:18:26.52,Default,,0,0,0,,You can't control gravity.
+Dialogue: 0,0:18:26.52,0:18:28.64,Default,,0,0,0,,Yeah, but it'll do for now.
+Dialogue: 0,0:18:28.64,0:18:31.44,Default,,0,0,0,,Mr. Leghorn: Terrific!\NI say, terrific job!
+Dialogue: 0,0:18:31.44,0:18:33.36,Default,,0,0,0,,I'd like to give\Nyou a reward
+Dialogue: 0,0:18:33.36,0:18:35.36,Default,,0,0,0,,for saving all\Nthese people
+Dialogue: 0,0:18:35.36,0:18:37.88,Default,,0,0,0,,who paid good money\Nto come into my worldrome.
+Dialogue: 0,0:18:37.88,0:18:39.32,Default,,0,0,0,,But, you know, we can't accept
+Dialogue: 0,0:18:39.32,0:18:40.68,Default,,0,0,0,,your reward,\NMr. Leghorn.
+Dialogue: 0,0:18:40.68,0:18:41.88,Default,,0,0,0,,Uh, but if we could,
+Dialogue: 0,0:18:41.88,0:18:43.88,Default,,0,0,0,,what kind of reward\Nare we talking about?
+Dialogue: 0,0:18:43.88,0:18:45.72,Default,,0,0,0,,Oh. Well, uh...
+Dialogue: 0,0:18:45.72,0:18:49.72,Default,,0,0,0,,How about a lifetime supply\Nof my own red-hot chili-gurt?
+Dialogue: 0,0:18:49.72,0:18:51.24,Default,,0,0,0,,Too rich for us.
+Dialogue: 0,0:18:51.24,0:18:52.20,Default,,0,0,0,,But not slam.
+Dialogue: 0,0:18:52.20,0:18:54.28,Default,,0,0,0,,[Panting]
+Dialogue: 0,0:18:54.28,0:18:57.36,Default,,0,0,0,,Go to town, son.
+Dialogue: 0,0:19:01.80,0:19:04.00,Default,,0,0,0,,Ok. It's official.
+Dialogue: 0,0:19:04.00,0:19:05.68,Default,,0,0,0,,I'm gonna be sick.
